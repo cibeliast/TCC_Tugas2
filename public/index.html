@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Notes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📝 My Notes</h1>
+
+<div class="form-container">
+<input type="hidden" id="note-id">
+
+<input type="text" id="judul" placeholder="Judul catatan">
+
+<textarea id="isi" placeholder="Tulis catatan"></textarea>
+
+<div class="form-buttons">
+<button id="btn-simpan" onclick="saveNote()">Simpan</button>
+<button id="btn-batal" onclick="resetForm()" style="display:none;">Batal</button>
+</div>
+
+</div>
+
+<hr>
+
+<div id="notes-list" class="notes-grid"></div>
+
+</div>
+
+
+<!-- Modal -->
+<div id="modal" class="modal">
+<div class="modal-content">
+
+<h2 id="modal-title"></h2>
+
+<p id="modal-body"></p>
+
+<small id="modal-date"></small>
+
+<div class="modal-buttons">
+<button id="modal-edit">Edit</button>
+<button id="modal-delete">Hapus</button>
+<button onclick="closeModal()">Tutup</button>
+</div>
+
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
